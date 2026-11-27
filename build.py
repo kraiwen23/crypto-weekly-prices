@@ -1,0 +1,77 @@
+#!/usr/bin/env python3
+"""Собирает публичный датасет недельных цен из projects/crypto-dca-calc/data → csv/, weekly.json, README.md.
+Запуск из корня репо: python3 projects/crypto-price-data/build.py ; публикация:
+python3 tools/gh_publish.py projects/crypto-price-data crypto-weekly-prices "<desc>" https://crypto-dca-calculator.pages.dev <topics>"""
+import csv, datetime, json, os
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+SRC = os.path.join(HERE, "..", "crypto-dca-calc", "data")
+SITE = "https://crypto-dca-calculator.pages.dev"
+meta = json.load(open(os.path.join(SRC, "_meta.json")))
+newest = max(m["last"] for m in meta)
+coins = [m for m in meta if newest - m["last"] < 14 * 86400]
+os.makedirs(os.path.join(HERE, "csv"), exist_ok=True)
+d = lambda t: datetime.datetime.fromtimestamp(t, datetime.timezone.utc).strftime("%Y-%m-%d")
+allp = {}
+rows = []
+for m in coins:
+    pts = json.load(open(os.path.join(SRC, m["sym"] + ".json")))
+    allp[m["sym"]] = {"name": m["name"], "prices": [[d(t), p] for t, p in pts]}
+    with open(os.path.join(HERE, "csv", m["sym"] + ".csv"), "w", newline="") as f:
+        w = csv.writer(f)
+        w.writerow(["week_start", "close_usdt"])
+        w.writerows([d(t), p] for t, p in pts)
+    slug = m["name"].lower().replace(" ", "-").replace("(", "").replace(")", "")
+    rows.append(f"| {m['name']} | {m['sym']} | {d(pts[0][0])} | {len(pts)} | [csv](csv/{m['sym']}.csv) | "
+                f"[DCA calculator]({SITE}/{slug}/) · [price history]({SITE}/{slug}/price-history/) |")
+json.dump({"source": "Binance public market data (weekly klines, close price in USDT)", "updated": d(newest),
+           "coins": allp}, open(os.path.join(HERE, "weekly.json"), "w"), separators=(",", ":"))
+readme = f"""# Crypto weekly prices — free CSV/JSON dataset
+
+Weekly closing prices (in USDT) for {len(coins)} major cryptocurrencies since 2017, in plain CSV and one JSON file.
+No API key, no rate limits — just `curl` the raw file. Updated regularly; last data point: **{d(newest)}**.
+
+Useful for backtesting dollar-cost averaging (DCA), charting, spreadsheets, teaching and quick research.
+
+## Coins
+
+| Name | Symbol | Since | Weeks | File | Interactive |
+|------|--------|-------|-------|------|-------------|
+{chr(10).join(rows)}
+
+## Usage
+
+```bash
+curl -s https://raw.githubusercontent.com/kraiwen23/crypto-weekly-prices/main/csv/BTC.csv | head
+```
+
+```python
+import pandas as pd
+btc = pd.read_csv("https://raw.githubusercontent.com/kraiwen23/crypto-weekly-prices/main/csv/BTC.csv", parse_dates=["week_start"])
+```
+
+Google Sheets: `=IMPORTDATA("https://raw.githubusercontent.com/kraiwen23/crypto-weekly-prices/main/csv/ETH.csv")`
+
+### DCA backtest in a few lines (`dca.py`, no dependencies)
+
+```bash
+python3 dca.py BTC 100 2020-01-01      # $100 every week since 2020
+```
+
+Prefer a UI? The same data powers the free **[Crypto DCA Calculator]({SITE}/)** — pick a coin, amount and start date,
+compare coins head-to-head ([BTC vs ETH]({SITE}/compare/bitcoin-vs-ethereum/)) or see yearly results.
+
+## Format
+
+- `csv/<SYMBOL>.csv` — `week_start` (YYYY-MM-DD, Monday, UTC), `close_usdt` (weekly close).
+- `weekly.json` — `{{"coins": {{"BTC": {{"name": "Bitcoin", "prices": [["2017-08-14", 4086.29], ...]}}}}}}`.
+- Delisted pairs are dropped (e.g. MATIC after the POL migration — see POL).
+
+## Source & license
+
+Prices are weekly klines from the Binance public market data API (USDT pairs), compiled as-is without adjustments.
+USDT ≈ USD but is not exactly USD. Not financial advice; check critical numbers against an official source.
+Code is MIT. The dataset is provided under CC0 as far as the compiler's rights go.
+"""
+open(os.path.join(HERE, "README.md"), "w").write(readme)
+print(len(coins), "coins, newest", d(newest))
