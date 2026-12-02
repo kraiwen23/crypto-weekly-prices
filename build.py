@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
 """Собирает публичный датасет недельных цен из projects/crypto-dca-calc/data → csv/, weekly.json, README.md.
 Запуск из корня репо: python3 projects/crypto-price-data/build.py ; публикация:
-python3 tools/gh_publish.py projects/crypto-price-data crypto-weekly-prices "<desc>" https://crypto-dca-calculator.pages.dev <topics>"""
+python3 tools/gh_publish.py projects/crypto-price-data crypto-weekly-prices "<desc>" https://cryptodcacalc.com <topics>"""
 import csv, datetime, json, os
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 SRC = os.path.join(HERE, "..", "crypto-dca-calc", "data")
-SITE = "https://crypto-dca-calculator.pages.dev"
+SITE = "https://cryptodcacalc.com"
 meta = json.load(open(os.path.join(SRC, "_meta.json")))
 newest = max(m["last"] for m in meta)
 coins = [m for m in meta if newest - m["last"] < 14 * 86400]
