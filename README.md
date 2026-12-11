@@ -34,7 +34,7 @@ Useful for backtesting dollar-cost averaging (DCA), charting, spreadsheets, teac
 | Pepe | PEPE | 2023-05-01 | 188 | [csv](csv/PEPE.csv) | [DCA calculator](https://cryptodcacalc.com/pepe/) · [price history](https://cryptodcacalc.com/pepe/price-history/) |
 | Hedera | HBAR | 2019-09-23 | 376 | [csv](csv/HBAR.csv) | [DCA calculator](https://cryptodcacalc.com/hedera/) · [price history](https://cryptodcacalc.com/hedera/price-history/) |
 | Filecoin | FIL | 2020-10-12 | 321 | [csv](csv/FIL.csv) | [DCA calculator](https://cryptodcacalc.com/filecoin/) · [price history](https://cryptodcacalc.com/filecoin/price-history/) |
-| Polygon | POL | 2024-09-09 | 117 | [csv](csv/POL.csv) | [DCA calculator](https://cryptodcacalc.com/polygon/) · [price history](https://cryptodcacalc.com/polygon/price-history/) |
+| Polygon | POL | 2019-04-22 | 398 | [csv](csv/POL.csv) | [DCA calculator](https://cryptodcacalc.com/polygon/) · [price history](https://cryptodcacalc.com/polygon/price-history/) |
 | Aave | AAVE | 2020-10-12 | 321 | [csv](csv/AAVE.csv) | [DCA calculator](https://cryptodcacalc.com/aave/) · [price history](https://cryptodcacalc.com/aave/price-history/) |
 | Algorand | ALGO | 2019-06-17 | 390 | [csv](csv/ALGO.csv) | [DCA calculator](https://cryptodcacalc.com/algorand/) · [price history](https://cryptodcacalc.com/algorand/price-history/) |
 
@@ -65,6 +65,14 @@ compare coins head-to-head ([BTC vs ETH](https://cryptodcacalc.com/compare/bitco
 - `csv/<SYMBOL>.csv` — `week_start` (YYYY-MM-DD, Monday, UTC), `close_usdt` (weekly close).
 - `weekly.json` — `{"coins": {"BTC": {"name": "Bitcoin", "prices": [["2017-08-14", 4086.29], ...]}}}`.
 - Delisted pairs are dropped (e.g. MATIC after the POL migration — see POL).
+
+
+## Telegram collectible gifts — price snapshot
+
+`csv/telegram-gifts.csv` — 125 Telegram gift collections: the lowest listing and the highest sale on Fragment, in TON
+(snapshot **2026-12-11**, refreshed about weekly). Searchable table with USD values:
+**[Telegram gifts price list](https://cryptodcacalc.com/telegram-gifts-price/)**. Source: public pages of fragment.com/gifts; other marketplaces
+(MRKT, Portals, Getgems) are not included and often list lower.
 
 ## Source & license
 
