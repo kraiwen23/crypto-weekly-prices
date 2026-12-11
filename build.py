@@ -26,6 +26,23 @@ for m in coins:
                 f"[DCA calculator]({SITE}/{slug}/) · [price history]({SITE}/{slug}/price-history/) |")
 json.dump({"source": "Binance public market data (weekly klines, close price in USDT)", "updated": d(newest),
            "coins": allp}, open(os.path.join(HERE, "weekly.json"), "w"), separators=(",", ":"))
+# с.378: снимок цен коллекционных подарков Telegram (data/gifts.json из fetch_gifts.py) → csv/telegram-gifts.csv
+GJ = os.path.join(HERE, "..", "crypto-dca-calc", "data", "gifts.json")
+gifts_md = ""
+if os.path.exists(GJ):
+    gj = json.load(open(GJ))
+    with open(os.path.join(HERE, "csv", "telegram-gifts.csv"), "w", newline="") as f:
+        w = csv.writer(f)
+        w.writerow(["date", "collection", "fragment_slug", "lowest_listing_ton", "highest_sale_ton", "highest_sale_date", "items"])
+        w.writerows([gj["date"], g["name"], g["slug"], g["min"], g["top"], g["top_date"], g["supply"]] for g in gj["gifts"])
+    gifts_md = f"""
+## Telegram collectible gifts — price snapshot
+
+`csv/telegram-gifts.csv` — {len(gj["gifts"])} Telegram gift collections: the lowest listing and the highest sale on Fragment, in TON
+(snapshot **{gj["date"]}**, refreshed about weekly). Searchable table with USD values:
+**[Telegram gifts price list]({SITE}/telegram-gifts-price/)**. Source: public pages of fragment.com/gifts; other marketplaces
+(MRKT, Portals, Getgems) are not included and often list lower.
+"""
 readme = f"""# Crypto weekly prices — free CSV/JSON dataset
 
 Weekly closing prices (in USDT) for {len(coins)} major cryptocurrencies since 2017, in plain CSV and one JSON file.
@@ -67,6 +84,7 @@ compare coins head-to-head ([BTC vs ETH]({SITE}/compare/bitcoin-vs-ethereum/)) o
 - `weekly.json` — `{{"coins": {{"BTC": {{"name": "Bitcoin", "prices": [["2017-08-14", 4086.29], ...]}}}}}}`.
 - Delisted pairs are dropped (e.g. MATIC after the POL migration — see POL).
 
+{gifts_md}
 ## Source & license
 
 Prices are weekly klines from the Binance public market data API (USDT pairs), compiled as-is without adjustments.
