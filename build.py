@@ -83,6 +83,8 @@ compare coins head-to-head ([BTC vs ETH]({SITE}/compare/bitcoin-vs-ethereum/)) o
 - `csv/<SYMBOL>.csv` — `week_start` (YYYY-MM-DD, Monday, UTC), `close_usdt` (weekly close).
 - `weekly.json` — `{{"coins": {{"BTC": {{"name": "Bitcoin", "prices": [["2017-08-14", 4086.29], ...]}}}}}}`.
 - Delisted pairs are dropped (e.g. MATIC after the POL migration — see POL).
+- Renamed coins are joined 1:1: `POL.csv` starts with MATIC/USDT history; `TON.csv` continues with GRAM/USDT after Toncoin was
+  renamed Gram on 2 July 2026 (the old TON/USDT pair stopped trading).
 
 {gifts_md}
 ## Source & license
