@@ -1,6 +1,6 @@
 # Crypto weekly prices — free CSV/JSON dataset
 
-Weekly closing prices (in USDT) for 28 major cryptocurrencies since 2017, in plain CSV and one JSON file.
+Weekly closing prices (in USDT) for 29 major cryptocurrencies since 2017, in plain CSV and one JSON file.
 No API key, no rate limits — just `curl` the raw file. Updated regularly; last data point: **2026-11-30**.
 
 Useful for backtesting dollar-cost averaging (DCA), charting, spreadsheets, teaching and quick research.
@@ -37,6 +37,7 @@ Useful for backtesting dollar-cost averaging (DCA), charting, spreadsheets, teac
 | Polygon | POL | 2019-04-22 | 398 | [csv](csv/POL.csv) | [DCA calculator](https://cryptodcacalc.com/polygon/) · [price history](https://cryptodcacalc.com/polygon/price-history/) |
 | Aave | AAVE | 2020-10-12 | 321 | [csv](csv/AAVE.csv) | [DCA calculator](https://cryptodcacalc.com/aave/) · [price history](https://cryptodcacalc.com/aave/price-history/) |
 | Algorand | ALGO | 2019-06-17 | 390 | [csv](csv/ALGO.csv) | [DCA calculator](https://cryptodcacalc.com/algorand/) · [price history](https://cryptodcacalc.com/algorand/price-history/) |
+| Toncoin | TON | 2024-08-05 | 122 | [csv](csv/TON.csv) | [DCA calculator](https://cryptodcacalc.com/toncoin/) · [price history](https://cryptodcacalc.com/toncoin/price-history/) |
 
 ## Usage
 
@@ -65,12 +66,14 @@ compare coins head-to-head ([BTC vs ETH](https://cryptodcacalc.com/compare/bitco
 - `csv/<SYMBOL>.csv` — `week_start` (YYYY-MM-DD, Monday, UTC), `close_usdt` (weekly close).
 - `weekly.json` — `{"coins": {"BTC": {"name": "Bitcoin", "prices": [["2017-08-14", 4086.29], ...]}}}`.
 - Delisted pairs are dropped (e.g. MATIC after the POL migration — see POL).
+- Renamed coins are joined 1:1: `POL.csv` starts with MATIC/USDT history; `TON.csv` continues with GRAM/USDT after Toncoin was
+  renamed Gram on 2 July 2026 (the old TON/USDT pair stopped trading).
 
 
 ## Telegram collectible gifts — price snapshot
 
 `csv/telegram-gifts.csv` — 125 Telegram gift collections: the lowest listing and the highest sale on Fragment, in TON
-(snapshot **2026-12-11**, refreshed about weekly). Searchable table with USD values:
+(snapshot **2026-12-14**, refreshed about weekly). Searchable table with USD values:
 **[Telegram gifts price list](https://cryptodcacalc.com/telegram-gifts-price/)**. Source: public pages of fragment.com/gifts; other marketplaces
 (MRKT, Portals, Getgems) are not included and often list lower.
 
