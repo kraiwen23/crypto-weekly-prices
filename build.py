@@ -42,7 +42,30 @@ if os.path.exists(GJ):
 (snapshot **{gj["date"]}**, refreshed about weekly). Searchable table with USD values:
 **[Telegram gifts price list]({SITE}/telegram-gifts-price/)**. Source: public pages of fragment.com/gifts; other marketplaces
 (MRKT, Portals, Getgems) are not included and often list lower.
+
+Telegram Stars and Premium prices in the App Store of 36 countries (local currency and USD) plus the Fragment price list:
+separate dataset **[kraiwen23/telegram-stars-prices](https://github.com/kraiwen23/telegram-stars-prices)**.
 """
+# с.403: итоги календарного года — тот же расчёт, что в блоке главной cryptodcacalc (crypto-dca-calc/ytd.py)
+import html, sys, types
+sys.path.insert(0, os.path.join(HERE, "..", "crypto-dca-calc"))
+import ytd
+_day = lambda t: datetime.datetime.fromtimestamp(t, datetime.timezone.utc).date()
+_g = types.SimpleNamespace(UPDATED=_day(newest), day=_day, esc=html.escape,
+                           price=lambda x: f"${x:,.2f}" if x >= 1 else (f"${x:,.4f}" if x >= 0.01 else f"${x:.8f}".rstrip("0")),
+                           COINS=[dict(m, slug=m["name"].lower().replace(" ", "-").replace("(", "").replace(")", "")) for m in coins],
+                           DATA={m["sym"]: json.load(open(os.path.join(SRC, m["sym"] + ".json"))) for m in coins})
+ytd_md = ""
+_sm = ytd.summary(_g)
+if _sm:
+    _y, _rs = ytd.rows(_g)
+    _inv = _rs[0]["inv"]
+    ytd_md = (f"## Crypto {_sm[1]}: weekly DCA vs buying on 1 January\n\n{_sm[2]}\n\n"
+              f"| Coin | Price change | ${ytd.AMOUNT}/week (${_inv:,.0f} in) | ${_inv:,.0f} on 1 Jan | Avg buy price |\n|---|---:|---:|---:|---:|\n"
+              + "\n".join(f"| [{r['m']['name']}]({SITE}/{r['m']['slug']}/) | {ytd._p(r['chg'])} | ${r['val']:,.0f} ({ytd._p(r['val'] / r['inv'] - 1)}) | "
+                          f"${r['lump']:,.0f} ({ytd._p(r['lump'] / r['inv'] - 1)}) | {_g.price(r['avg'])} |" for r in _rs)
+              + f"\n\nComputed from this dataset (weekly closes, fees not included). Interactive version with any amount and start date: "
+              f"[Crypto DCA Calculator]({SITE}/).\n\n")
 readme = f"""# Crypto weekly prices — free CSV/JSON dataset
 
 Weekly closing prices (in USDT) for {len(coins)} major cryptocurrencies since 2017, in plain CSV and one JSON file.
@@ -50,7 +73,7 @@ No API key, no rate limits — just `curl` the raw file. Updated regularly; last
 
 Useful for backtesting dollar-cost averaging (DCA), charting, spreadsheets, teaching and quick research.
 
-## Coins
+{ytd_md}## Coins
 
 | Name | Symbol | Since | Weeks | File | Interactive |
 |------|--------|-------|-------|------|-------------|
