@@ -5,11 +5,11 @@ No API key, no rate limits — just `curl` the raw file. Updated regularly; last
 
 Useful for backtesting dollar-cost averaging (DCA), charting, spreadsheets, teaching and quick research.
 
-## Crypto in 2026 (to 13 December): weekly DCA vs buying on 1 January
+## Crypto in 2026 (to 13 December): weekly DCA vs a lump sum in the first week of January
 
-1 of 29 major coins we track were up in 2026 (to 13 December). Buying $100 every week from the first week of January left 2 of 29 in profit, and weekly DCA ended ahead of putting the whole amount in on 1 January for 27 of 29 coins. Bitcoin: −48% for the year; $5,000 invested weekly would be worth $3,366 (−33%), average buy price $70,714.47.
+1 of 29 major coins we track were up in 2026 (to 13 December). Buying $100 every week from the first week of January left 2 of 29 in profit, and weekly DCA ended ahead of putting the whole amount in during the first week of January for 27 of 29 coins. Bitcoin: −48% for the year; $5,000 invested weekly would be worth $3,366 (−33%), average buy price $70,714.47.
 
-| Coin | Price change | $100/week ($5,000 in) | $5,000 on 1 Jan | Avg buy price |
+| Coin | Price change | $100/week ($5,000 in) | $5,000 in week 1 | Avg buy price |
 |---|---:|---:|---:|---:|
 | [NEAR Protocol](https://cryptodcacalc.com/near-protocol/) | +45% | $6,891 (+38%) | $7,257 (+45%) | $1.82 |
 | [Pepe](https://cryptodcacalc.com/pepe/) | −50% | $5,043 (+1%) | $2,521 (−50%) | $0.00000359 |
