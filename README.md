@@ -5,41 +5,41 @@ No API key, no rate limits — just `curl` the raw file. Updated regularly; last
 
 Useful for backtesting dollar-cost averaging (DCA), charting, spreadsheets, teaching and quick research.
 
-## Crypto in 2026 (to 7 December): weekly DCA vs buying on 1 January
+## Crypto in 2026 (to 13 December): weekly DCA vs buying on 1 January
 
-1 of 29 major coins we track were up in 2026 (to 7 December). Buying $100 every week from the first week of January left 2 of 29 in profit, and weekly DCA ended ahead of putting the whole amount in on 1 January for 27 of 29 coins. Bitcoin: −48% for the year; $4,900 invested weekly would be worth $3,314 (−32%), average buy price $70,387.79.
+1 of 29 major coins we track were up in 2026 (to 13 December). Buying $100 every week from the first week of January left 2 of 29 in profit, and weekly DCA ended ahead of putting the whole amount in on 1 January for 27 of 29 coins. Bitcoin: −48% for the year; $5,000 invested weekly would be worth $3,366 (−33%), average buy price $70,714.47.
 
-| Coin | Price change | $100/week ($4,900 in) | $4,900 on 1 Jan | Avg buy price |
+| Coin | Price change | $100/week ($5,000 in) | $5,000 on 1 Jan | Avg buy price |
 |---|---:|---:|---:|---:|
-| [NEAR Protocol](https://cryptodcacalc.com/near-protocol/) | +47% | $6,746 (+38%) | $7,220 (+47%) | $1.82 |
-| [Pepe](https://cryptodcacalc.com/pepe/) | −38% | $4,993 (+2%) | $3,058 (−38%) | $0.00000355 |
-| [Uniswap](https://cryptodcacalc.com/uniswap/) | −27% | $4,781 (−2%) | $3,556 (−27%) | $4.06 |
-| [Algorand](https://cryptodcacalc.com/algorand/) | −30% | $4,700 (−4%) | $3,444 (−30%) | $0.0970 |
-| [Arbitrum](https://cryptodcacalc.com/arbitrum/) | −52% | $4,327 (−12%) | $2,371 (−52%) | $0.1119 |
-| [TRON](https://cryptodcacalc.com/tron/) | −8% | $4,264 (−13%) | $4,524 (−8%) | $0.3177 |
-| [Aave](https://cryptodcacalc.com/aave/) | −46% | $4,202 (−14%) | $2,628 (−46%) | $105.04 |
-| [Litecoin](https://cryptodcacalc.com/litecoin/) | −49% | $3,803 (−22%) | $2,490 (−49%) | $51.59 |
-| [Chainlink](https://cryptodcacalc.com/chainlink/) | −45% | $3,721 (−24%) | $2,674 (−45%) | $9.49 |
-| [Stellar](https://cryptodcacalc.com/stellar/) | −45% | $3,563 (−27%) | $2,695 (−45%) | $0.1697 |
-| [Ethereum](https://cryptodcacalc.com/ethereum/) | −53% | $3,472 (−29%) | $2,306 (−53%) | $2,074.38 |
-| [Avalanche](https://cryptodcacalc.com/avalanche/) | −58% | $3,462 (−29%) | $2,056 (−58%) | $8.14 |
-| [BNB](https://cryptodcacalc.com/bnb/) | −50% | $3,431 (−30%) | $2,434 (−50%) | $641.53 |
-| [Polygon](https://cryptodcacalc.com/polygon/) | −63% | $3,348 (−32%) | $1,830 (−63%) | $0.0897 |
-| [Bitcoin](https://cryptodcacalc.com/bitcoin/) | −48% | $3,314 (−32%) | $2,563 (−48%) | $70,387.79 |
-| [Sui](https://cryptodcacalc.com/sui/) | −68% | $3,297 (−33%) | $1,575 (−68%) | $0.8584 |
-| [Solana](https://cryptodcacalc.com/solana/) | −59% | $3,290 (−33%) | $2,016 (−59%) | $85.60 |
-| [Ethereum Classic](https://cryptodcacalc.com/ethereum-classic/) | −60% | $3,178 (−35%) | $1,961 (−60%) | $7.63 |
-| [Bitcoin Cash](https://cryptodcacalc.com/bitcoin-cash/) | −71% | $3,114 (−36%) | $1,409 (−71%) | $293.64 |
-| [Shiba Inu](https://cryptodcacalc.com/shiba-inu/) | −61% | $3,111 (−37%) | $1,888 (−61%) | $0.00000513 |
-| [XRP](https://cryptodcacalc.com/xrp/) | −62% | $3,067 (−37%) | $1,856 (−62%) | $1.26 |
-| [Hedera](https://cryptodcacalc.com/hedera/) | −60% | $2,929 (−40%) | $1,972 (−60%) | $0.0790 |
-| [Cosmos](https://cryptodcacalc.com/cosmos/) | −62% | $2,909 (−41%) | $1,858 (−62%) | $1.64 |
-| [Cardano](https://cryptodcacalc.com/cardano/) | −68% | $2,898 (−41%) | $1,550 (−68%) | $0.2091 |
-| [Dogecoin](https://cryptodcacalc.com/dogecoin/) | −65% | $2,824 (−42%) | $1,700 (−65%) | $0.0831 |
-| [Toncoin](https://cryptodcacalc.com/toncoin/) | −56% | $2,802 (−43%) | $2,178 (−56%) | $1.36 |
-| [Polkadot](https://cryptodcacalc.com/polkadot/) | −73% | $2,665 (−46%) | $1,316 (−73%) | $1.02 |
-| [Filecoin](https://cryptodcacalc.com/filecoin/) | −72% | $2,417 (−51%) | $1,352 (−72%) | $0.8152 |
-| [Aptos](https://cryptodcacalc.com/aptos/) | −81% | $2,342 (−52%) | $929 (−81%) | $0.7019 |
+| [NEAR Protocol](https://cryptodcacalc.com/near-protocol/) | +45% | $6,891 (+38%) | $7,257 (+45%) | $1.82 |
+| [Pepe](https://cryptodcacalc.com/pepe/) | −50% | $5,043 (+1%) | $2,521 (−50%) | $0.00000359 |
+| [Uniswap](https://cryptodcacalc.com/uniswap/) | −32% | $4,849 (−3%) | $3,385 (−32%) | $4.08 |
+| [Algorand](https://cryptodcacalc.com/algorand/) | −32% | $4,768 (−5%) | $3,414 (−32%) | $0.0975 |
+| [Arbitrum](https://cryptodcacalc.com/arbitrum/) | −54% | $4,372 (−13%) | $2,284 (−54%) | $0.1130 |
+| [TRON](https://cryptodcacalc.com/tron/) | −6% | $4,358 (−13%) | $4,704 (−6%) | $0.3172 |
+| [Aave](https://cryptodcacalc.com/aave/) | −45% | $4,257 (−15%) | $2,742 (−45%) | $105.81 |
+| [Litecoin](https://cryptodcacalc.com/litecoin/) | −51% | $3,851 (−23%) | $2,434 (−51%) | $51.98 |
+| [Chainlink](https://cryptodcacalc.com/chainlink/) | −46% | $3,775 (−25%) | $2,684 (−46%) | $9.55 |
+| [Stellar](https://cryptodcacalc.com/stellar/) | −47% | $3,616 (−28%) | $2,648 (−47%) | $0.1707 |
+| [Ethereum](https://cryptodcacalc.com/ethereum/) | −53% | $3,519 (−30%) | $2,337 (−53%) | $2,088.60 |
+| [Avalanche](https://cryptodcacalc.com/avalanche/) | −60% | $3,502 (−30%) | $2,017 (−60%) | $8.21 |
+| [BNB](https://cryptodcacalc.com/bnb/) | −50% | $3,481 (−30%) | $2,508 (−50%) | $645.19 |
+| [Polygon](https://cryptodcacalc.com/polygon/) | −50% | $3,398 (−32%) | $2,519 (−50%) | $0.0902 |
+| [Bitcoin](https://cryptodcacalc.com/bitcoin/) | −48% | $3,366 (−33%) | $2,600 (−48%) | $70,714.47 |
+| [Solana](https://cryptodcacalc.com/solana/) | −57% | $3,333 (−33%) | $2,142 (−57%) | $86.22 |
+| [Sui](https://cryptodcacalc.com/sui/) | −66% | $3,331 (−33%) | $1,707 (−66%) | $0.8669 |
+| [Ethereum Classic](https://cryptodcacalc.com/ethereum-classic/) | −61% | $3,217 (−36%) | $1,931 (−61%) | $7.69 |
+| [Shiba Inu](https://cryptodcacalc.com/shiba-inu/) | −64% | $3,147 (−37%) | $1,801 (−64%) | $0.00000518 |
+| [Bitcoin Cash](https://cryptodcacalc.com/bitcoin-cash/) | −71% | $3,143 (−37%) | $1,460 (−71%) | $296.84 |
+| [XRP](https://cryptodcacalc.com/xrp/) | −62% | $3,104 (−38%) | $1,879 (−62%) | $1.27 |
+| [Hedera](https://cryptodcacalc.com/hedera/) | −62% | $2,967 (−41%) | $1,882 (−62%) | $0.0796 |
+| [Cosmos](https://cryptodcacalc.com/cosmos/) | −58% | $2,951 (−41%) | $2,085 (−58%) | $1.65 |
+| [Cardano](https://cryptodcacalc.com/cardano/) | −69% | $2,929 (−41%) | $1,544 (−69%) | $0.2111 |
+| [Dogecoin](https://cryptodcacalc.com/dogecoin/) | −68% | $2,856 (−43%) | $1,601 (−68%) | $0.0838 |
+| [Toncoin](https://cryptodcacalc.com/toncoin/) | −58% | $2,844 (−43%) | $2,084 (−58%) | $1.37 |
+| [Polkadot](https://cryptodcacalc.com/polkadot/) | −74% | $2,691 (−46%) | $1,298 (−74%) | $1.03 |
+| [Filecoin](https://cryptodcacalc.com/filecoin/) | −73% | $2,444 (−51%) | $1,346 (−73%) | $0.8227 |
+| [Aptos](https://cryptodcacalc.com/aptos/) | −83% | $2,359 (−53%) | $864 (−83%) | $0.7110 |
 
 Computed from this dataset (weekly closes, fees not included). Interactive version with any amount and start date: [Crypto DCA Calculator](https://cryptodcacalc.com/).
 
