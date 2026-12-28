@@ -51,17 +51,17 @@ import html, sys, types
 sys.path.insert(0, os.path.join(HERE, "..", "crypto-dca-calc"))
 import ytd
 _day = lambda t: datetime.datetime.fromtimestamp(t, datetime.timezone.utc).date()
-_g = types.SimpleNamespace(UPDATED=_day(newest), day=_day, esc=html.escape,
+_g = types.SimpleNamespace(UPDATED=_day(newest + 6 * 86400), day=_day, esc=html.escape,
                            price=lambda x: f"${x:,.2f}" if x >= 1 else (f"${x:,.4f}" if x >= 0.01 else f"${x:.8f}".rstrip("0")),
                            COINS=[dict(m, slug=m["name"].lower().replace(" ", "-").replace("(", "").replace(")", "")) for m in coins],
-                           DATA={m["sym"]: json.load(open(os.path.join(SRC, m["sym"] + ".json"))) for m in coins})
+                           DATA={m["sym"]: [[t + 6 * 86400, p] for t, p in json.load(open(os.path.join(SRC, m["sym"] + ".json")))] for m in coins})  # как gen.py: дата закрытия недели
 ytd_md = ""
 _sm = ytd.summary(_g)
 if _sm:
     _y, _rs = ytd.rows(_g)
     _inv = _rs[0]["inv"]
-    ytd_md = (f"## Crypto {_sm[1]}: weekly DCA vs buying on 1 January\n\n{_sm[2]}\n\n"
-              f"| Coin | Price change | ${ytd.AMOUNT}/week (${_inv:,.0f} in) | ${_inv:,.0f} on 1 Jan | Avg buy price |\n|---|---:|---:|---:|---:|\n"
+    ytd_md = (f"## Crypto {_sm[1]}: weekly DCA vs a lump sum in the first week of January\n\n{_sm[2]}\n\n"
+              f"| Coin | Price change | ${ytd.AMOUNT}/week (${_inv:,.0f} in) | ${_inv:,.0f} in week 1 | Avg buy price |\n|---|---:|---:|---:|---:|\n"
               + "\n".join(f"| [{r['m']['name']}]({SITE}/{r['m']['slug']}/) | {ytd._p(r['chg'])} | ${r['val']:,.0f} ({ytd._p(r['val'] / r['inv'] - 1)}) | "
                           f"${r['lump']:,.0f} ({ytd._p(r['lump'] / r['inv'] - 1)}) | {_g.price(r['avg'])} |" for r in _rs)
               + f"\n\nComputed from this dataset (weekly closes, fees not included). Interactive version with any amount and start date: "
