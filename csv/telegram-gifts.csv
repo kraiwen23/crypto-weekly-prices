@@ -1,126 +1,127 @@
 date,collection,fragment_slug,lowest_listing_ton,highest_sale_ton,highest_sale_date,items
-2026-12-16,Algorithm Cups,algorithmcup,3000.0,5000.0,Sep 19,72
-2026-12-16,Artisan Bricks,artisanbrick,140.0,990.0,Dec 9,3223
-2026-12-16,Astral Shards,astralshard,198.0,3222.0,Sep 27,3101
-2026-12-16,B-Day Candles,bdaycandle,9.0,161.0,Nov 25,27509
-2026-12-16,Berry Boxes,berrybox,15.0,111.0,Sep 20,9803
-2026-12-16,Big Years,bigyear,9.0,1000.0,"Nov 17, 2025",14994
-2026-12-16,Bling Binkies,blingbinky,40.0,665.0,Dec 14,2544
-2026-12-16,Bonded Rings,bondedring,63.0,3000.0,"Dec 26, 2025",3181
-2026-12-16,Bow Ties,bowtie,10.0,333.0,Apr 21,10229
-2026-12-16,Bunny Muffins,bunnymuffin,15.0,500.0,"Mar 18, 2025",7636
-2026-12-16,Candy Canes,candycane,8.0,306.0,Nov 8,20849
-2026-12-16,Chill Flames,chillflame,8.0,333.0,Dec 13,61136
-2026-12-16,Clover Pins,cloverpin,10.0,3333.0,Jan 18,22904
-2026-12-16,Cookie Hearts,cookieheart,10.0,300.0,Nov 2,15639
-2026-12-16,Crystal Balls,crystalball,24.0,500.0,Nov 5,9185
-2026-12-16,Cupid Charms,cupidcharm,35.0,730.0,"Nov 26, 2025",6711
-2026-12-16,Desk Calendars,deskcalendar,10.0,1049.0,Feb 11,37445
-2026-12-16,Diamond Rings,diamondring,60.0,1050.0,"Jun 8, 2025",9275
-2026-12-16,Durov’s Caps,durovscap,630.0,6555.0,Feb 5,3417
-2026-12-16,Durov’s Glasses,durovsglasses,300.0,555.0,Oct 12,997
-2026-12-16,Easter Eggs,easteregg,9.0,525.0,"May 22, 2025",30483
-2026-12-16,Electric Skulls,electricskull,49.0,1500.0,Dec 14,4641
-2026-12-16,Eternal Candles,eternalcandle,11.0,388.0,Sep 25,13815
-2026-12-16,Eternal Roses,eternalrose,55.0,380.0,"Nov 29, 2025",6405
-2026-12-16,Evil Eyes,evileye,15.0,777.0,Jan 9,20085
-2026-12-16,Faith Amulets,faithamulet,11.0,1111.0,Sep 11,14617
-2026-12-16,Fine Pens,finepen,14.0,300.0,Aug 27,6156
-2026-12-16,Flying Brooms,flyingbroom,19.0,200.0,Oct 20,7288
-2026-12-16,Fresh Socks,freshsocks,9.0,500.0,Feb 7,15587
-2026-12-16,Gem Signets,gemsignet,104.0,800.0,Aug 8,2335
-2026-12-16,Genie Lamps,genielamp,58.0,890.0,"Jul 9, 2025",2959
-2026-12-16,Ginger Cookies,gingercookie,9.0,600.0,Aug 3,21246
-2026-12-16,Hanging Stars,hangingstar,15.0,1000.0,Sep 26,8013
-2026-12-16,Happy Brownies,happybrownie,9.0,100.0,Nov 28,14840
-2026-12-16,Heart Lockets,heartlocket,1778.0,12733.88,"Sep 6, 2025",1341
-2026-12-16,Heroic Helmets,heroichelmet,260.0,20000.0,Aug 17,1415
-2026-12-16,Hex Pots,hexpot,10.0,190.0,"Jul 2, 2025",15761
-2026-12-16,Hoarse Horses,hoarsehorse,188.0,500.0,Nov 28,1320
-2026-12-16,Holiday Drinks,holidaydrink,10.0,350.0,"Sep 17, 2025",8118
-2026-12-16,Homemade Cakes,homemadecake,9.0,130.0,Feb 5,35228
-2026-12-16,Hypno Lollipops,hypnolollipop,9.0,300.0,Jan 29,10410
-2026-12-16,Ice Creams,icecream,8.0,250.0,Nov 22,43699
-2026-12-16,Input Keys,inputkey,12.0,2425.0,Oct 28,18421
-2026-12-16,Instant Ramens,instantramen,8.0,239.0,Jan 1,31707
-2026-12-16,Intelligence Cups,intelligencecup,1700.0,5555.0,Dec 5,38
-2026-12-16,Ion Gems,iongem,135.0,5000.0,"May 20, 2025",2847
-2026-12-16,Ionic Dryers,ionicdryer,25.0,200.0,Dec 7,3306
-2026-12-16,Jacks-in-the-Box,jackinthebox,9.0,399.0,Oct 10,18163
-2026-12-16,Jelly Bunnies,jellybunny,16.0,300.0,Aug 15,15511
-2026-12-16,Jester Hats,jesterhat,9.0,250.0,Sep 22,15737
-2026-12-16,Jingle Bells,jinglebells,15.0,600.0,Dec 15,10206
-2026-12-16,Jolly Chimps,jollychimp,13.0,1111.0,Apr 4,19084
-2026-12-16,Joyful Bundles,joyfulbundle,15.0,340.0,Feb 22,5132
-2026-12-16,Khabib’s Papakhas,khabibspapakha,45.0,700.0,Jun 8,4426
-2026-12-16,Kissed Frogs,kissedfrog,93.0,900.0,Dec 14,7972
-2026-12-16,Liberty Figures,libertyfigure,10.0,1199.0,Oct 28,37847
-2026-12-16,Light Swords,lightsword,12.0,333.0,Dec 8,19989
-2026-12-16,Lol Pops,lolpop,8.0,888.0,Nov 23,75585
-2026-12-16,Loot Bags,lootbag,197.0,11111.0,"May 16, 2025",6833
-2026-12-16,Love Candles,lovecandle,19.0,350.0,"Sep 5, 2025",3854
-2026-12-16,Love Potions,lovepotion,28.0,1333.0,Nov 5,7510
-2026-12-16,Low Riders,lowrider,111.0,10000.0,Aug 17,7304
-2026-12-16,Lucky Lockets,luckylocket,20.0,999.0,Dec 6,3115
-2026-12-16,Lunar Snakes,lunarsnake,9.0,300.0,Nov 2,23690
-2026-12-16,Lush Bouquets,lushbouquet,13.0,990.0,Nov 23,8043
-2026-12-16,Mad Pumpkins,madpumpkin,20.0,575.0,Oct 8,7332
-2026-12-16,Magic Potions,magicpotion,99.0,700.0,"Sep 15, 2025",3382
-2026-12-16,Mighty Arms,mightyarm,188.0,2150.0,"Oct 6, 2025",1917
-2026-12-16,Mini Oscars,minioscar,121.0,10000.0,Aug 17,2276
-2026-12-16,Mirage Lamps,miragelamp,9.0,888.0,Nov 28,6631
-2026-12-16,Money Pots,moneypot,9.0,1250.0,Jul 28,11254
-2026-12-16,Mood Packs,moodpack,9.0,400.0,Oct 17,21913
-2026-12-16,Moon Pendants,moonpendant,12.0,360.0,Aug 23,15322
-2026-12-16,Mousse Cakes,moussecake,10.0,252.0,Mar 5,10071
-2026-12-16,Myth Masks,mythmask,14.0,1000.0,Dec 9,14047
-2026-12-16,Nail Bracelets,nailbracelet,190.0,2655.0,Apr 27,2061
-2026-12-16,Neko Helmets,nekohelmet,58.0,888.0,"Sep 19, 2025",4609
-2026-12-16,Party Sparklers,partysparkler,9.0,550.0,Jan 24,24740
-2026-12-16,Perfume Bottles,perfumebottle,107.0,889.0,May 4,2257
-2026-12-16,Pet Snakes,petsnake,9.0,400.0,Feb 15,14624
-2026-12-16,Plush Pepes,plushpepe,9999.0,88888.0,Feb 5,2499
-2026-12-16,Pool Floats,poolfloat,9.0,500.0,Dec 13,22098
-2026-12-16,Precious Peaches,preciouspeach,388.0,2627.0,May 1,2201
-2026-12-16,Pretty Posies,prettyposy,10.0,222.0,Sep 26,7624
-2026-12-16,Rare Birds,rarebird,44.0,10106.0,Aug 17,4388
-2026-12-16,Record Players,recordplayer,21.0,500.0,Dec 13,6143
-2026-12-16,Resistance Dogs,resistancedog,619.0,9999.0,Dec 14,3497
-2026-12-16,Restless Jars,restlessjar,10.0,700.0,Dec 13,11298
-2026-12-16,Sakura Flowers,sakuraflower,16.0,6753.0,Feb 13,16085
-2026-12-16,Santa Hats,santahat,12.0,265.0,Dec 10,14585
-2026-12-16,Scared Cats,scaredcat,353.0,12500.0,May 31,14706
-2026-12-16,Sharp Tongues,sharptongue,84.0,1950.0,"Sep 21, 2025",4137
-2026-12-16,Signet Rings,signetring,60.0,1600.0,May 5,7717
-2026-12-16,Skull Flowers,skullflower,19.0,288.0,Feb 13,7543
-2026-12-16,Sky Stilettos,skystilettos,35.0,500.0,Feb 4,7570
-2026-12-16,Sleigh Bells,sleighbell,18.0,580.0,"Nov 25, 2025",4923
-2026-12-16,Snake Boxes,snakebox,9.0,220.0,Sep 28,12895
-2026-12-16,Snoop Cigars,snoopcigar,25.0,4200.0,Aug 28,21856
-2026-12-16,Snoop Doggs,snoopdogg,10.0,1000.0,"Sep 23, 2025",66829
-2026-12-16,Snow Globes,snowglobe,14.0,320.0,"Nov 25, 2025",7833
-2026-12-16,Snow Mittens,snowmittens,13.0,200.0,Aug 26,6113
-2026-12-16,Spiced Wines,spicedwine,9.0,300.0,Nov 2,14306
-2026-12-16,Spring Baskets,springbasket,10.0,1000.0,Mar 2,16534
-2026-12-16,Spy Agarics,spyagaric,12.0,2345.0,May 16,30485
-2026-12-16,Star Notepads,starnotepad,9.0,1111.0,"Jun 17, 2025",10798
-2026-12-16,Stellar Rockets,stellarrocket,9.0,1200.0,Apr 9,19673
-2026-12-16,Surge Boards,surgeboard,11.0,500.0,Dec 4,5556
-2026-12-16,Swag Bags,swagbag,10.0,188.0,Mar 22,25491
-2026-12-16,Swiss Watches,swisswatch,83.0,13588.0,Jan 10,11644
-2026-12-16,Tama Gadgets,tamagadget,9.0,350.0,"Dec 20, 2025",13201
-2026-12-16,Timeless Books,timelessbook,9.0,2000.0,Jul 25,12549
-2026-12-16,Top Hats,tophat,17.0,550.0,Jun 20,10030
-2026-12-16,Toy Bears,toybear,50.0,1300.0,Nov 30,30833
-2026-12-16,Trapped Hearts,trappedheart,28.0,400.0,"Jul 9, 2025",10185
-2026-12-16,UFC Strikes,ufcstrike,29.0,14400.0,Aug 17,8506
-2026-12-16,Valentine Boxes,valentinebox,22.0,520.0,Feb 14,4650
-2026-12-16,Vice Creams,vicecream,8.0,630.0,Nov 14,60475
-2026-12-16,Victory Medals,victorymedal,9.0,900.0,Jun 7,19666
-2026-12-16,Vintage Cigars,vintagecigar,66.0,5555.0,Dec 7,9742
-2026-12-16,Voodoo Dolls,voodoodoll,66.0,3333.0,Sep 2,11714
-2026-12-16,Westside Signs,westsidesign,180.0,1500.0,"Sep 22, 2025",5472
-2026-12-16,Whip Cupcakes,whipcupcake,9.0,345.0,Nov 28,19700
-2026-12-16,Winter Wreaths,winterwreath,10.0,4444.0,Mar 1,11603
-2026-12-16,Witch Hats,witchhat,10.0,333.0,"Mar 19, 2025",32694
-2026-12-16,Xmas Stockings,xmasstocking,8.0,220.0,Mar 11,21059
+2026-12-28,Algorithm Cups,algorithmcup,3000.0,5000.0,Sep 19,75
+2026-12-28,Artisan Bricks,artisanbrick,133.0,990.0,Dec 9,3305
+2026-12-28,Astral Shards,astralshard,197.0,4000.0,Dec 18,3130
+2026-12-28,B-Day Candles,bdaycandle,9.0,161.0,Nov 25,28199
+2026-12-28,Berry Boxes,berrybox,19.0,111.0,Sep 20,10069
+2026-12-28,Big Years,bigyear,9.0,1000.0,"Nov 17, 2025",15823
+2026-12-28,Bling Binkies,blingbinky,44.0,665.0,Dec 14,2675
+2026-12-28,Bonded Rings,bondedring,67.0,3000.0,"Dec 26, 2025",3246
+2026-12-28,Bow Ties,bowtie,11.0,333.0,Apr 21,10648
+2026-12-28,Bunny Muffins,bunnymuffin,17.0,500.0,"Mar 18, 2025",7876
+2026-12-28,Candy Canes,candycane,9.0,306.0,Nov 8,22418
+2026-12-28,Chill Flames,chillflame,9.0,333.0,Dec 13,66583
+2026-12-28,Clover Pins,cloverpin,10.0,3333.0,Jan 18,24136
+2026-12-28,Cookie Hearts,cookieheart,10.0,300.0,Nov 2,16472
+2026-12-28,Creamy Bowls,creamybowl,10.0,499.0,Dec 27,9837
+2026-12-28,Crystal Balls,crystalball,24.0,500.0,Nov 5,9398
+2026-12-28,Cupid Charms,cupidcharm,39.0,730.0,"Nov 26, 2025",6961
+2026-12-28,Desk Calendars,deskcalendar,10.0,1049.0,Feb 11,38480
+2026-12-28,Diamond Rings,diamondring,65.0,1050.0,"Jun 8, 2025",9450
+2026-12-28,Durov’s Caps,durovscap,639.0,6555.0,Feb 5,3451
+2026-12-28,Durov’s Glasses,durovsglasses,300.0,555.0,Oct 12,1100
+2026-12-28,Easter Eggs,easteregg,9.0,525.0,"May 22, 2025",31523
+2026-12-28,Electric Skulls,electricskull,49.0,1500.0,Dec 14,4705
+2026-12-28,Eternal Candles,eternalcandle,13.0,388.0,Sep 25,14246
+2026-12-28,Eternal Roses,eternalrose,55.0,380.0,"Nov 29, 2025",6650
+2026-12-28,Evil Eyes,evileye,16.0,777.0,Jan 9,20620
+2026-12-28,Faith Amulets,faithamulet,11.0,1111.0,Sep 11,15282
+2026-12-28,Fine Pens,finepen,15.0,300.0,Aug 27,6982
+2026-12-28,Flying Brooms,flyingbroom,20.0,555.0,Dec 25,7490
+2026-12-28,Fresh Socks,freshsocks,9.0,500.0,Feb 7,16711
+2026-12-28,Gem Signets,gemsignet,105.0,800.0,Aug 8,2397
+2026-12-28,Genie Lamps,genielamp,75.0,890.0,"Jul 9, 2025",3011
+2026-12-28,Ginger Cookies,gingercookie,12.0,600.0,Aug 3,22174
+2026-12-28,Hanging Stars,hangingstar,18.0,1000.0,Sep 26,8296
+2026-12-28,Happy Brownies,happybrownie,9.0,100.0,Nov 28,16086
+2026-12-28,Heart Lockets,heartlocket,1778.0,12733.88,"Sep 6, 2025",1344
+2026-12-28,Heroic Helmets,heroichelmet,264.0,20000.0,Aug 17,1440
+2026-12-28,Hex Pots,hexpot,10.0,190.0,"Jul 2, 2025",16183
+2026-12-28,Hoarse Horses,hoarsehorse,197.0,500.0,Nov 28,1725
+2026-12-28,Holiday Drinks,holidaydrink,12.0,350.0,"Sep 17, 2025",8819
+2026-12-28,Homemade Cakes,homemadecake,10.0,151.0,Dec 16,35828
+2026-12-28,Hypno Lollipops,hypnolollipop,9.0,300.0,Jan 29,10860
+2026-12-28,Ice Creams,icecream,9.0,250.0,Nov 22,46575
+2026-12-28,Input Keys,inputkey,12.0,2425.0,Oct 28,19514
+2026-12-28,Instant Ramens,instantramen,9.0,239.0,Jan 1,33857
+2026-12-28,Intelligence Cups,intelligencecup,3499.0,5555.0,Dec 5,40
+2026-12-28,Ion Gems,iongem,138.0,5000.0,"May 20, 2025",2886
+2026-12-28,Ionic Dryers,ionicdryer,27.0,200.0,Dec 7,3510
+2026-12-28,Jacks-in-the-Box,jackinthebox,9.0,399.0,Oct 10,18691
+2026-12-28,Jelly Bunnies,jellybunny,16.0,300.0,Aug 15,16055
+2026-12-28,Jester Hats,jesterhat,9.0,250.0,Sep 22,16862
+2026-12-28,Jingle Bells,jinglebells,18.0,600.0,Dec 15,10678
+2026-12-28,Jolly Chimps,jollychimp,15.0,1111.0,Apr 4,19937
+2026-12-28,Joyful Bundles,joyfulbundle,18.0,340.0,Feb 22,5510
+2026-12-28,Khabib’s Papakhas,khabibspapakha,48.0,700.0,Jun 8,4733
+2026-12-28,Kissed Frogs,kissedfrog,85.0,900.0,Dec 14,8034
+2026-12-28,Liberty Figures,libertyfigure,11.0,1199.0,Oct 28,41977
+2026-12-28,Light Swords,lightsword,13.0,333.0,Dec 8,20847
+2026-12-28,Lol Pops,lolpop,9.0,888.0,Nov 23,78655
+2026-12-28,Loot Bags,lootbag,222.0,11111.0,"May 16, 2025",6902
+2026-12-28,Love Candles,lovecandle,21.0,350.0,"Sep 5, 2025",4049
+2026-12-28,Love Potions,lovepotion,28.0,1333.0,Nov 5,7729
+2026-12-28,Low Riders,lowrider,130.0,10000.0,Aug 17,7477
+2026-12-28,Lucky Lockets,luckylocket,20.0,999.0,Dec 6,3944
+2026-12-28,Lunar Snakes,lunarsnake,9.0,300.0,Nov 2,25408
+2026-12-28,Lush Bouquets,lushbouquet,12.0,990.0,Nov 23,8524
+2026-12-28,Mad Pumpkins,madpumpkin,20.0,575.0,Oct 8,7523
+2026-12-28,Magic Potions,magicpotion,100.0,700.0,"Sep 15, 2025",3415
+2026-12-28,Mighty Arms,mightyarm,189.0,2150.0,"Oct 6, 2025",1941
+2026-12-28,Mini Oscars,minioscar,122.0,10000.0,Aug 17,2341
+2026-12-28,Mirage Lamps,miragelamp,9.0,888.0,Nov 28,8633
+2026-12-28,Money Pots,moneypot,10.0,1250.0,Jul 28,11782
+2026-12-28,Mood Packs,moodpack,9.0,1165.0,Dec 20,23850
+2026-12-28,Moon Pendants,moonpendant,13.0,360.0,Aug 23,15933
+2026-12-28,Mousse Cakes,moussecake,10.0,288.0,Dec 16,10914
+2026-12-28,Myth Masks,mythmask,17.0,1499.0,Dec 27,19263
+2026-12-28,Nail Bracelets,nailbracelet,190.0,2655.0,Apr 27,2097
+2026-12-28,Neko Helmets,nekohelmet,67.0,888.0,"Sep 19, 2025",4714
+2026-12-28,Party Sparklers,partysparkler,11.0,550.0,Jan 24,25789
+2026-12-28,Perfume Bottles,perfumebottle,182.0,889.0,May 4,2288
+2026-12-28,Pet Snakes,petsnake,9.0,400.0,Feb 15,15635
+2026-12-28,Plush Pepes,plushpepe,9999.0,88888.0,Feb 5,2504
+2026-12-28,Pool Floats,poolfloat,9.0,500.0,Dec 13,24100
+2026-12-28,Precious Peaches,preciouspeach,400.0,2627.0,May 1,2217
+2026-12-28,Pretty Posies,prettyposy,10.0,222.0,Sep 26,8313
+2026-12-28,Rare Birds,rarebird,50.0,10106.0,Aug 17,4568
+2026-12-28,Record Players,recordplayer,22.0,500.0,Dec 13,6452
+2026-12-28,Resistance Dogs,resistancedog,710.0,9999.0,Dec 14,4035
+2026-12-28,Restless Jars,restlessjar,10.0,1400.0,Dec 22,11840
+2026-12-28,Sakura Flowers,sakuraflower,19.0,6753.0,Feb 13,17176
+2026-12-28,Santa Hats,santahat,15.0,350.0,Dec 24,15367
+2026-12-28,Scared Cats,scaredcat,374.0,12500.0,May 31,14809
+2026-12-28,Sharp Tongues,sharptongue,88.0,1950.0,"Sep 21, 2025",4201
+2026-12-28,Signet Rings,signetring,59.0,1600.0,May 5,7875
+2026-12-28,Skull Flowers,skullflower,23.0,309.0,Dec 16,7726
+2026-12-28,Sky Stilettos,skystilettos,46.0,500.0,Feb 4,8055
+2026-12-28,Sleigh Bells,sleighbell,28.0,580.0,"Nov 25, 2025",5309
+2026-12-28,Snake Boxes,snakebox,9.0,220.0,Sep 28,13942
+2026-12-28,Snoop Cigars,snoopcigar,28.0,4200.0,Aug 28,22862
+2026-12-28,Snoop Doggs,snoopdogg,12.0,1000.0,"Sep 23, 2025",70273
+2026-12-28,Snow Globes,snowglobe,15.0,320.0,"Nov 25, 2025",8241
+2026-12-28,Snow Mittens,snowmittens,16.0,200.0,Aug 26,6560
+2026-12-28,Spiced Wines,spicedwine,10.0,300.0,Nov 2,14819
+2026-12-28,Spring Baskets,springbasket,11.0,1000.0,Mar 2,17549
+2026-12-28,Spy Agarics,spyagaric,12.0,2345.0,May 16,31043
+2026-12-28,Star Notepads,starnotepad,10.0,1111.0,"Jun 17, 2025",11260
+2026-12-28,Stellar Rockets,stellarrocket,9.0,1200.0,Apr 9,20603
+2026-12-28,Surge Boards,surgeboard,12.0,500.0,Dec 4,6154
+2026-12-28,Swag Bags,swagbag,10.0,188.0,Mar 22,26796
+2026-12-28,Swiss Watches,swisswatch,100.0,13588.0,Jan 10,11789
+2026-12-28,Tama Gadgets,tamagadget,9.0,350.0,"Dec 20, 2025",13852
+2026-12-28,Timeless Books,timelessbook,10.0,2000.0,Jul 25,13550
+2026-12-28,Top Hats,tophat,19.0,550.0,Jun 20,10331
+2026-12-28,Toy Bears,toybear,50.0,1300.0,Nov 30,31104
+2026-12-28,Trapped Hearts,trappedheart,36.0,400.0,"Jul 9, 2025",10331
+2026-12-28,UFC Strikes,ufcstrike,34.0,14400.0,Aug 17,9176
+2026-12-28,Valentine Boxes,valentinebox,24.0,520.0,Feb 14,4906
+2026-12-28,Vice Creams,vicecream,9.0,630.0,Nov 14,65463
+2026-12-28,Victory Medals,victorymedal,9.0,900.0,Jun 7,20932
+2026-12-28,Vintage Cigars,vintagecigar,70.0,5555.0,Dec 7,9935
+2026-12-28,Voodoo Dolls,voodoodoll,98.0,3333.0,Sep 2,11985
+2026-12-28,Westside Signs,westsidesign,222.0,1500.0,"Sep 22, 2025",5520
+2026-12-28,Whip Cupcakes,whipcupcake,9.0,345.0,Nov 28,21189
+2026-12-28,Winter Wreaths,winterwreath,11.0,4444.0,Mar 1,12276
+2026-12-28,Witch Hats,witchhat,10.0,333.0,"Mar 19, 2025",33118
+2026-12-28,Xmas Stockings,xmasstocking,9.0,220.0,Mar 11,23663
